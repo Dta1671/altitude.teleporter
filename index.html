@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GeoFS Altitude Teleport Script</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #ffffff;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 2.4rem;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            margin-top: 40px;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 6px;
+        }
+
+        p {
+            line-height: 1.6;
+            color: #e0e0e0;
+        }
+
+        .card {
+            background: rgba(0,0,0,0.45);
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        pre {
+            background: #0b0b0b;
+            padding: 16px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 0.9rem;
+            color: #9cdcfe;
+        }
+
+        .highlight {
+            color: #4fc3f7;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 0.85rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>✈ GeoFS Altitude Teleport Script</h1>
+    <p>
+        A lightweight JavaScript tool that lets you instantly teleport your aircraft
+        to any altitude in <span class="highlight">GeoFS Flight Simulator</span>,
+        using a clean and simple on-screen GUI.
+    </p>
+
+    <div class="card">
+        <h2>What Does This Script Do?</h2>
+        <p>
+            This script adds a small control panel directly into the GeoFS game screen.
+            You simply enter a desired altitude (in feet), press <b>Teleport</b>,
+            and your aircraft is instantly moved to that altitude while keeping
+            the same latitude and longitude.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Main Features</h2>
+        <ul>
+            <li>In-game GUI panel (no page reload)</li>
+            <li>Altitude input in <b>feet</b></li>
+            <li>Instant vertical teleport</li>
+            <li>Keeps current position (lat / lon)</li>
+            <li>Very lightweight and fast</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>How to Use</h2>
+        <ol>
+            <li>Open <b>GeoFS</b> in your browser</li>
+            <li>Press <b>F12</b> to open Developer Tools</li>
+            <li>Go to the <b>Console</b> tab</li>
+            <li>Paste the script and press <b>Enter</b></li>
+            <li>Enter your desired altitude and click <b>Teleport</b></li>
+        </ol>
+    </div>
+
+    <div class="card">
+        <h2>Example (Console Script)</h2>
+        <pre>
+(function () {
+    // Creates a GUI panel that lets you teleport
+    // your aircraft to any altitude you want
+})();
+        </pre>
+    </div>
+
+    <div class="card">
+        <h2>Important Notes</h2>
+        <ul>
+            <li>Altitude is entered in <b>feet</b></li>
+            <li>Internally converted to meters for GeoFS</li>
+            <li>Be careful with overspeed or stall after teleporting</li>
+            <li>For simulation realism, use responsibly</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        Made for GeoFS • Educational & Experimental Use
+    </div>
+</div>
+
+</body>
+</html>
